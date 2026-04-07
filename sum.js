@@ -1,0 +1,28 @@
+function capitalize(string) {
+  return string.charAt(0).toUpperCase() + string.slice(1);
+}
+
+function reverse(string) {
+  return string.split("").reverse().join("");
+}
+
+const calculate = {
+  add(a, b) {
+    return a + b;
+  },
+  subtract(a, b) {
+    return a - b;
+  },
+  divide(a, b) {
+    return a / b;
+  },
+  multiply(a, b) {
+    return a * b;
+  },
+};
+
+module.exports = {
+  capitalize,
+  reverse,
+  calculate,
+};

@@ -1,0 +1,22 @@
+{
+  "name": "odin-jest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sum.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watch *.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dinozzzo/odin-jest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dinozzzo/odin-jest/issues"
+  },
+  "homepage": "https://github.com/Dinozzzo/odin-jest#readme"
+}
